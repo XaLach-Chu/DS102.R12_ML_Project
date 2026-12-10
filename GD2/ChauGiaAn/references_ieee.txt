@@ -1,0 +1,13 @@
+[1] S. J. Taylor and B. Letham, "Forecasting at Scale," The American Statistician, vol. 72, no. 1, pp. 37–45, Jan. 2018, doi: 10.1080/00031305.2017.1380080.
+
+[2] T. Chen and C. Guestrin, "XGBoost: A Scalable Tree Boosting System," in Proc. 22nd ACM SIGKDD Int. Conf. Knowledge Discovery and Data Mining (KDD), San Francisco, CA, USA, Aug. 2016, pp. 785–794, doi: 10.1145/2939672.2939785.
+
+[3] S. Makridakis, E. Spiliotis, and V. Assimakopoulos, "M5 accuracy competition: Results, findings, and conclusions," International Journal of Forecasting, vol. 38, no. 4, pp. 1346–1364, Oct.–Dec. 2022, doi: 10.1016/j.ijforecast.2021.11.013.
+
+[4] A. Mitra, A. Jain, A. Kishore, and P. Kumar, "A Comparative Study of Demand Forecasting Models for a Multi-Channel Retail Company: A Novel Hybrid Machine Learning Approach," Operations Research Forum, vol. 3, no. 4, art. no. 58, Sep. 2022, doi: 10.1007/s43069-022-00166-4.
+
+[5] S. Ratre and J. Jayaraj, "Sales Prediction Using ARIMA, Facebook's Prophet and XGBoost Model of Machine Learning," in Machine Learning, Image Processing, Network Security and Data Sciences (MIND 2021), Singapore: Springer Nature Singapore, 2023, pp. 101–111, doi: 10.1007/978-981-19-5868-7_9.
+
+[6] J. Huang, Q. Chen, and C. Yu, "A New Feature Based Deep Attention Sales Forecasting Model for Enterprise Sustainable Development," Sustainability, vol. 14, no. 19, art. no. 12224, Sep. 2022, doi: 10.3390/su141912224.
+
+[7] L. Ni, Z. Huang, and N. Fu, "A Stacking-Based Fusion Framework for Dynamic Demand Forecasting in E-Commerce," Mathematics, vol. 13, no. 21, art. no. 3436, Oct. 2025, doi: 10.3390/math13213436.
